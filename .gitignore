@@ -1,0 +1,11 @@
+# Ignore dataset folders
+data/
+
+# Ignore trained models
+*.pt
+
+# Ignore temporary files
+__pycache__/
+*.pyc
+*.pkl
+.DS_Store
